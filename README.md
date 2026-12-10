@@ -14,6 +14,8 @@ Die Integration wird unabhängig vom Messstellenbetreiber entwickelt. Die Quelle
 
 Dieses Repository ist zunächst ein **benutzerdefiniertes Repository**, kein Eintrag im HACS-Standardkatalog.
 
+**Aktueller Stand:** Das GitHub-Repository ist privat. Für die reguläre Verteilung an Nutzer über HACS muss es zunächst vom Eigentümer öffentlich geschaltet werden. Bis dahin steht dir die manuelle Installation zur Verfügung. Die HACS-Validierung wird bei privaten Repositories übersprungen und läuft nach der Veröffentlichung beim nächsten Push oder manuellen Workflow-Start automatisch mit.
+
 1. Öffne HACS in Home Assistant.
 2. Öffne das Menü oben rechts und wähle **Benutzerdefinierte Repositories**.
 3. Trage `https://github.com/Chlorex/Netzfrequenz` ein und wähle den Typ **Integration**.

@@ -83,7 +83,9 @@ async def setup_entry(hass, measurement):
     return entry
 
 
-@pytest.mark.parametrize("error", [InvalidData("stale"), aiohttp.ClientError(), TimeoutError()])
+@pytest.mark.parametrize(
+    "error", [InvalidData("stale"), aiohttp.ClientError(), TimeoutError()]
+)
 async def test_sensor_recovery_and_unload(hass, measurement, error):
     entry = await setup_entry(hass, measurement)
     states = hass.states.async_all("sensor")
@@ -129,7 +131,7 @@ async def test_options_reload(hass, measurement):
     assert entry.runtime_data.update_interval == timedelta(seconds=60)
 
 
-@pytest.mark.parametrize("interval", [0, -1, 3601, "invalid"])
+@pytest.mark.parametrize("interval", [0, -1, 3601, "invalid", 1.5])
 async def test_invalid_interval(hass, interval):
     with patch(
         "custom_components.netzfrequenz.config_flow.fetch_measurement",

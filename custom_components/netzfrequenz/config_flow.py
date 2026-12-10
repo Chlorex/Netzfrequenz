@@ -23,7 +23,8 @@ def interval_schema(default: int) -> vol.Schema:
     return vol.Schema(
         {
             vol.Required(CONF_SCAN_INTERVAL, default=default): vol.All(
-                vol.Coerce(int), vol.Range(min=MIN_SCAN_INTERVAL, max=MAX_SCAN_INTERVAL)
+                int,
+                vol.Range(min=MIN_SCAN_INTERVAL, max=MAX_SCAN_INTERVAL),
             )
         }
     )
