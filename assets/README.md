@@ -1,14 +1,33 @@
-# Integrationsicon
+# Integrationslogo
 
-Das Icon zeigt einen Strommast in **#00DBE7** mit einer davorliegenden Sinuswelle in **#39E74E**. Der Hintergrund ist transparent. Die beiden Farben sind in den vollständig deckenden Flächen exakt gesetzt; Randpixel werden für eine saubere Darstellung geglättet.
+Ab Version **0.1.3** wird das vom Projekteigentümer bereitgestellte Bild mit blauem Strommast, türkisfarbener Sinuswelle und dunkler, abgerundeter Kachel verwendet. Das Design inklusive Hintergrund und weißer Außenecken wird unverändert übernommen; für Home Assistant werden lediglich kleinere PNG-Versionen exportiert.
 
-- Bearbeitbare Quelle: [netzfrequenz.svg](netzfrequenz.svg)
+- Originalbild: [netzfrequenz-source.png](netzfrequenz-source.png), 1024 × 1024 Pixel
 - Home-Assistant-Icon: [icon.png](../custom_components/netzfrequenz/brand/icon.png), 256 × 256 Pixel
 - Hochauflösende Variante: [icon@2x.png](../custom_components/netzfrequenz/brand/icon@2x.png), 512 × 512 Pixel
 
 Home Assistant unterstützt lokale Bilder im `brand/`-Ordner benutzerdefinierter Integrationen ab **2026.3**. Auf älteren unterstützten Versionen funktioniert die Integration weiter; das mitgelieferte Integrationsicon wird dort jedoch nicht über diesen Mechanismus angezeigt. Das Bild ist unabhängig vom konfigurierbaren Symbol der Sensorentität.
 
-## Gestaltung und Export
+Da das Logo quadratisch ist, werden nur `icon.png` und `icon@2x.png` benötigt. Home Assistant verwendet das Icon auch als Logo, wenn keine separate `logo.png` vorhanden ist.
+
+## Export des aktuellen Logos
+
+Die PNG-Dateien werden mit Lanczos-Verkleinerung aus dem Original exportiert. Pillow ist ausschließlich ein Entwicklungswerkzeug, keine Laufzeitabhängigkeit der Integration:
+
+```python
+from pathlib import Path
+from PIL import Image
+
+with Image.open("assets/netzfrequenz-source.png") as source:
+    for size, name in [(256, "icon.png"), (512, "icon@2x.png")]:
+        source.resize((size, size), Image.Resampling.LANCZOS).save(
+            Path("custom_components/netzfrequenz/brand", name), optimize=True
+        )
+```
+
+## Vorheriger Entwurf (Version 0.1.2)
+
+Die Datei [netzfrequenz.svg](netzfrequenz.svg) bleibt als Quelle des früheren Entwurfs erhalten. Sie wird nicht mehr für das aktive Integrationslogo verwendet.
 
 Ein erster Motivvorschlag wurde mit dem eingebauten Imagegen-Werkzeug erstellt. Das finale Icon wurde anschließend als eigenständige SVG-Grafik umgesetzt, damit die angegebenen Farben und klare Konturen reproduzierbar bleiben. Die PNG-Dateien werden direkt aus dem SVG gerendert.
 
