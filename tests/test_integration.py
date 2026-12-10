@@ -12,7 +12,7 @@ from homeassistant.util import dt as dt_util
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 
 from custom_components.netzfrequenz.api import InvalidData, Measurement
-from custom_components.netzfrequenz.const import DOMAIN
+from custom_components.netzfrequenz.const import DOMAIN, PROVIDER_INFO_URL
 
 
 @pytest.fixture
@@ -35,6 +35,7 @@ async def test_user_setup(hass, measurement):
             DOMAIN, context={"source": config_entries.SOURCE_USER}
         )
         assert result["type"] is FlowResultType.FORM
+        assert result["description_placeholders"]["provider_info_url"] == PROVIDER_INFO_URL
         result = await hass.config_entries.flow.async_configure(
             result["flow_id"], {"scan_interval": 3}
         )
@@ -122,6 +123,7 @@ async def test_options_reload(hass, measurement):
         return_value=measurement,
     ):
         result = await hass.config_entries.options.async_init(entry.entry_id)
+        assert result["description_placeholders"]["provider_info_url"] == PROVIDER_INFO_URL
         result = await hass.config_entries.options.async_configure(
             result["flow_id"], user_input={"scan_interval": 60}
         )

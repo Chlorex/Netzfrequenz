@@ -15,6 +15,7 @@ from .const import (
     MAX_SCAN_INTERVAL,
     MIN_SCAN_INTERVAL,
     NAME,
+    PROVIDER_INFO_URL,
 )
 
 
@@ -63,6 +64,7 @@ class NetzfrequenzConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             step_id="user",
             data_schema=interval_schema(DEFAULT_SCAN_INTERVAL),
             errors=errors,
+            description_placeholders={"provider_info_url": PROVIDER_INFO_URL},
         )
 
     @staticmethod
@@ -87,5 +89,8 @@ class NetzfrequenzOptionsFlow(config_entries.OptionsFlow):
             else:
                 return self.async_create_entry(title="", data=validated)
         return self.async_show_form(
-            step_id="init", data_schema=interval_schema(current), errors=errors
+            step_id="init",
+            data_schema=interval_schema(current),
+            errors=errors,
+            description_placeholders={"provider_info_url": PROVIDER_INFO_URL},
         )
