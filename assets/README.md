@@ -1,8 +1,8 @@
 # Integrationslogo
 
-Ab Version **0.1.3** wird das vom Projekteigentümer bereitgestellte Bild mit blauem Strommast, türkisfarbener Sinuswelle und dunkler, abgerundeter Kachel verwendet. Das Design inklusive Hintergrund und weißer Außenecken wird unverändert übernommen; für Home Assistant werden lediglich kleinere PNG-Versionen exportiert.
+Ab Version **0.1.3** wird das vom Projekteigentümer bereitgestellte Bild mit blauem Strommast, türkisfarbener Sinuswelle und dunkler, abgerundeter Kachel verwendet. Das Design inklusive Hintergrund und transparenter Außenecken wird unverändert übernommen; für Home Assistant werden lediglich kleinere PNG-Versionen exportiert.
 
-- Originalbild: [netzfrequenz-source.png](netzfrequenz-source.png), 1024 × 1024 Pixel
+- Originalbild: [netzfrequenz-source.png](netzfrequenz-source.png), 2048 × 2048 Pixel
 - Home-Assistant-Icon: [icon.png](../custom_components/netzfrequenz/brand/icon.png), 256 × 256 Pixel
 - Hochauflösende Variante: [icon@2x.png](../custom_components/netzfrequenz/brand/icon@2x.png), 512 × 512 Pixel
 
