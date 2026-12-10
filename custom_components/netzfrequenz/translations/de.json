@@ -17,7 +17,7 @@
           "scan_interval": "Abrufintervall (Sekunden)"
         },
         "title": "Abrufintervall",
-        "description": "Änderungen gelten ohne Neustart von Home Assistant."
+        "description": "Häufige Abrufe mit einem kurzen Intervall erhöhen die Last auf den Servern von netzfrequenzmessung.de. Neue Messwerte stehen nur alle drei Sekunden bereit. Bitte wähle ein möglichst langes Intervall; laut Betreiber sollte höchstens einmal pro Sekunde abgefragt werden. [Hinweise des Betreibers zur API und Serverbelastung](https://netzfrequenzmessung.de/aktuelles.htm#2025_09_2).\n\nÄnderungen gelten ohne Neustart von Home Assistant."
       }
     },
     "error": {
@@ -35,7 +35,7 @@
           "scan_interval": "Abrufintervall (Sekunden)"
         },
         "title": "Netzfrequenz einrichten",
-        "description": "Privater Gebrauch. Neue Messwerte alle drei Sekunden."
+        "description": "Messwerte für den privaten Gebrauch abrufen.\n\nHäufige Abrufe mit einem kurzen Intervall erhöhen die Last auf den Servern von netzfrequenzmessung.de. Neue Messwerte stehen nur alle drei Sekunden bereit. Bitte wähle ein möglichst langes Intervall; laut Betreiber sollte höchstens einmal pro Sekunde abgefragt werden. [Hinweise des Betreibers zur API und Serverbelastung](https://netzfrequenzmessung.de/aktuelles.htm#2025_09_2)."
       }
     },
     "error": {

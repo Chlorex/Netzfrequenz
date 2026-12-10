@@ -17,7 +17,7 @@
           "scan_interval": "Polling interval (seconds)"
         },
         "title": "Polling interval",
-        "description": "Changes apply without restarting Home Assistant."
+        "description": "Frequent requests with a short interval increase the load on the servers of netzfrequenzmessung.de. New measurements are only provided every three seconds. Please choose the longest practical interval; the provider asks that requests be limited to at most once per second. [Provider information about the API and server load](https://netzfrequenzmessung.de/aktuelles.htm#2025_09_2).\n\nChanges apply without restarting Home Assistant."
       }
     },
     "error": {
@@ -35,7 +35,7 @@
           "scan_interval": "Polling interval (seconds)"
         },
         "title": "Set up grid frequency",
-        "description": "Private use. New measurements every three seconds."
+        "description": "Retrieve measurements for private use.\n\nFrequent requests with a short interval increase the load on the servers of netzfrequenzmessung.de. New measurements are only provided every three seconds. Please choose the longest practical interval; the provider asks that requests be limited to at most once per second. [Provider information about the API and server load](https://netzfrequenzmessung.de/aktuelles.htm#2025_09_2)."
       }
     },
     "error": {
