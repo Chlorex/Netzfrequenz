@@ -26,7 +26,8 @@
   },
   "config": {
     "abort": {
-      "already_configured": "Grid frequency is already configured."
+      "already_configured": "Grid frequency is already configured.",
+      "single_instance_allowed": "Only one grid frequency integration can be configured."
     },
     "step": {
       "user": {

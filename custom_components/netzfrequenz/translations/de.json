@@ -17,7 +17,7 @@
           "scan_interval": "Abrufintervall (Sekunden)"
         },
         "title": "Abrufintervall",
-        "description": "Aenderungen gelten ohne Neustart von Home Assistant."
+        "description": "Änderungen gelten ohne Neustart von Home Assistant."
       }
     },
     "error": {
@@ -26,7 +26,8 @@
   },
   "config": {
     "abort": {
-      "already_configured": "Netzfrequenz ist bereits eingerichtet."
+      "already_configured": "Netzfrequenz ist bereits eingerichtet.",
+      "single_instance_allowed": "Es kann nur eine Netzfrequenz-Integration eingerichtet werden."
     },
     "step": {
       "user": {
@@ -39,7 +40,7 @@
     },
     "error": {
       "cannot_connect": "Verbindung zur Datenquelle fehlgeschlagen.",
-      "invalid_data": "Ungueltige oder veraltete Messwerte.",
+      "invalid_data": "Ungültige oder veraltete Messwerte.",
       "invalid_interval": "Bitte 1 bis 3600 Sekunden eingeben."
     }
   }

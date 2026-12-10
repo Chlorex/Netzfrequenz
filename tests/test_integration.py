@@ -45,7 +45,7 @@ async def test_user_setup(hass, measurement):
             DOMAIN, context={"source": config_entries.SOURCE_USER}
         )
         assert duplicate["type"] is FlowResultType.ABORT
-        assert duplicate["reason"] == "already_configured"
+        assert duplicate["reason"] == "single_instance_allowed"
 
 
 @pytest.mark.parametrize(
