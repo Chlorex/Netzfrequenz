@@ -1,5 +1,7 @@
 # Netzfrequenz für Home Assistant
 
+<img src="custom_components/netzfrequenz/brand/icon@2x.png" alt="Netzfrequenz: Strommast mit Sinuswelle" width="128" height="128">
+
 Eine über die Oberfläche konfigurierbare Integration für die aktuelle Netzfrequenz von [netzfrequenzmessung.de](https://netzfrequenzmessung.de/aktuelles.htm). **Keine YAML-Konfiguration erforderlich.** Die Darstellung gestaltest du mit den vorhandenen Dashboard-Karten.
 
 ## Voraussetzungen

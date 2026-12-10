@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Netzfrequenz</title>
+  <desc>A cyan electricity pylon behind a green sine wave.</desc>
+  <g fill="none" stroke="#00DBE7" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M140 478 256 34 372 478M120 478H164M348 478H392"/>
+    <path d="M229 138H283M208 216H304M187 296H325M165 382H347M140 478H372"/>
+    <path d="M229 138 304 216 187 296 347 382 140 478M283 138 208 216 325 296 165 382 372 478"/>
+    <path d="M237 106 108 150H404L275 106M215 190 84 232H428L297 190"/>
+    <path d="M112 150V184M400 150V184M88 232V266M424 232V266"/>
+    <path d="M101 172H123M101 184H123M389 172H411M389 184H411M77 254H99M77 266H99M413 254H435M413 266H435" stroke-width="14"/>
+  </g>
+  <path d="M20 288C60 288 60 224 100 224S180 352 260 352 340 224 420 224C460 224 460 288 492 288" fill="none" stroke="#39E74E" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
