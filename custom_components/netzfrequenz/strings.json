@@ -1,0 +1,46 @@
+{
+  "entity": {
+    "sensor": {
+      "measurement_time": {
+        "name": "Measurement time"
+      },
+      "frequency": {
+        "name": "Frequency"
+      }
+    }
+  },
+  "title": "Netzfrequenz",
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Polling interval (seconds)"
+        },
+        "title": "Polling interval",
+        "description": "Changes apply without restarting Home Assistant."
+      }
+    },
+    "error": {
+      "invalid_interval": "Enter 1 to 3600 seconds."
+    }
+  },
+  "config": {
+    "abort": {
+      "already_configured": "Grid frequency is already configured."
+    },
+    "step": {
+      "user": {
+        "data": {
+          "scan_interval": "Polling interval (seconds)"
+        },
+        "title": "Set up grid frequency",
+        "description": "Private use. New measurements every three seconds."
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to the data source.",
+      "invalid_data": "Invalid or outdated measurement.",
+      "invalid_interval": "Enter 1 to 3600 seconds."
+    }
+  }
+}

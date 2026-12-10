@@ -1,0 +1,46 @@
+{
+  "entity": {
+    "sensor": {
+      "measurement_time": {
+        "name": "Messzeitpunkt"
+      },
+      "frequency": {
+        "name": "Frequenz"
+      }
+    }
+  },
+  "title": "Netzfrequenz",
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Abrufintervall (Sekunden)"
+        },
+        "title": "Abrufintervall",
+        "description": "Aenderungen gelten ohne Neustart von Home Assistant."
+      }
+    },
+    "error": {
+      "invalid_interval": "Bitte 1 bis 3600 Sekunden eingeben."
+    }
+  },
+  "config": {
+    "abort": {
+      "already_configured": "Netzfrequenz ist bereits eingerichtet."
+    },
+    "step": {
+      "user": {
+        "data": {
+          "scan_interval": "Abrufintervall (Sekunden)"
+        },
+        "title": "Netzfrequenz einrichten",
+        "description": "Privater Gebrauch. Neue Messwerte alle drei Sekunden."
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung zur Datenquelle fehlgeschlagen.",
+      "invalid_data": "Ungueltige oder veraltete Messwerte.",
+      "invalid_interval": "Bitte 1 bis 3600 Sekunden eingeben."
+    }
+  }
+}
